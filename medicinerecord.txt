@@ -1,0 +1,2 @@
+THE DATA IS STORED IN FORMAT Name:Quantity:PricePerItem:Shelf_Number
+
